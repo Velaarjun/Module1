@@ -24,4 +24,4 @@ a=5
 Odd
 
 ## Result
-Thus the code is sucessfully executed 
+Thus the code is sucessfully executed
